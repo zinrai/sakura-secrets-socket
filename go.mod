@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/ogen-go/ogen v1.25.0
-	github.com/sacloud/sacloud-sdk-go v0.8.0
+	github.com/sacloud/sacloud-sdk-go v0.9.0
 )
 
 require (
